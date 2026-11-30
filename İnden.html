@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>İzmir Mobil Lastikçi | 7/24 Yol Yardım ve Lastik Tamiri</title>
+  <meta name="description" content="İzmir geneli 7/24 mobil lastik yol yardım, en yakın lastikçi, yerinde lastik tamiri, stepne değişimi ve acil lastik servisi. Hemen arayın veya konum atın: 0553 210 50 32" />
+  <meta name="keywords" content="İzmir mobil lastikçi, lastikçi, izmir mobil lastik yol yardım, en yakın lastikçi, 7/24 açık lastikçi, gece açık lastikçi, nöbetçi lastikçi, yerinde lastik tamiri, acil lastikçi, stepne değişimi, bijon kırılması, lastik patladı, yolda kaldım lastikçi, konak lastikçi, bornova lastikçi, karşıyaka lastikçi, buca lastikçi, gaziemir lastikçi, çeşme otoyolu lastikçi, çevre yolu lastikçi" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "İzmir Mobil Lastikçi",
+    "telephone": "+905532105032",
+    "areaServed": "İzmir",
+    "openingHours": "Mo-Su 00:00-23:59"
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #181b22;
+      --card-2: #202530;
+      --text: #f5f7fa;
+      --muted: #a6b0c2;
+      --accent: #f59e0b;
+      --accent-dark: #d97706;
+      --green: #16a34a;
+      --green-dark: #15803d;
+      --border: #2c3240;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.55; padding-bottom: 84px; }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 960px; margin: 0 auto; padding: 16px; }
+    header {
+      background: linear-gradient(135deg, #171a21 0%, #241d12 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 20px 16px 28px;
+    }
+    .topbar {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px;
+      margin-bottom: 20px;
+    }
+    .brand { font-size: 1.25rem; font-weight: 800; color: var(--accent); letter-spacing: 0.3px; }
+    .badge { background: rgba(245, 158, 11, 0.15); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.35); padding: 5px 12px; border-radius: 999px; font-size: 0.85rem; font-weight: 700; }
+    h1 { font-size: clamp(1.75rem, 4.5vw, 2.6rem); line-height: 1.18; font-weight: 900; margin-bottom: 12px; }
+    h1 span { color: var(--accent); }
+    .hero-sub { color: var(--muted); font-size: 1rem; max-width: 720px; margin-bottom: 20px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 14px 20px; border-radius: 12px; font-weight: 800; font-size: 1rem;
+      border: none; cursor: pointer; transition: transform 0.12s ease, opacity 0.15s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-call { background: var(--accent); color: #111318; flex: 1 1 220px; }
+    .btn-wa { background: var(--green); color: #fff; flex: 1 1 220px; }
+    .btn-sec { background: var(--card-2); color: var(--text); border: 1px solid var(--border); }
+    section { margin-top: 22px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+      padding: 18px; margin-bottom: 16px;
+    }
+    h2 { font-size: 1.3rem; margin-bottom: 12px; color: var(--text); }
+    h3 { font-size: 1.02rem; margin-bottom: 6px; color: #fbbf24; }
+    p { color: var(--muted); font-size: 0.95rem; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+    .mini-box { background: var(--card-2); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
+    label { display: block; font-size: 0.88rem; font-weight: 700; color: #e5e7eb; margin: 10px 0 6px; }
+    select, input {
+      width: 100%; padding: 12px; border-radius: 10px; border: 1px solid var(--border);
+      background: var(--bg); color: var(--text); font-size: 0.95rem;
+    }
+    .status-box {
+      margin-top: 12px; padding: 12px; border-radius: 10px;
+      background: rgba(22, 163, 74, 0.12); border: 1px solid rgba(22, 163, 74, 0.35);
+      color: #dcfce7; font-size: 0.9rem;
+    }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .chip {
+      background: var(--card-2); border: 1px solid var(--border); color: var(--muted);
+      padding: 6px 11px; border-radius: 999px; font-size: 0.82rem;
+    }
+    .sticky-bar {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 99;
+      display: flex; gap: 10px; padding: 10px 12px;
+      background: rgba(15, 17, 21, 0.96); border-top: 1px solid var(--border);
+      backdrop-filter: blur(8px);
+    }
+    .sticky-bar .btn { padding: 12px 14px; font-size: 0.95rem; flex: 1; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container" style="padding-top:0;padding-bottom:0;">
+      <div class="topbar">
+        <div class="brand">İZMİR MOBİL LASTİKÇİ</div>
+        <div class="badge">7/24 NÖBETÇİ YOL YARDIM</div>
+      </div>
+      <h1>İzmir Mobil Lastikçi — <span>Yolda Kaldığınız Yerde</span> Yanınızdayız</h1>
+      <p class="hero-sub">
+        İzmir geneli ve otoyollarda gece-gündüz yerinde lastik tamiri, stepne değişimi, bijon işlemleri ve acil yol yardım. Konumunuzu tek dokunuşla gönderin veya hemen arayın.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-call" href="tel:05532105032">HEMEN ARA: 0553 210 50 32</a>
+        <button class="btn btn-wa" type="button" onclick="sendWhatsApp(true)">WHATSAPP KONUM AT</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Saniyeler İçinde Yardım İste</h2>
+      <p>Araç tipinizi ve lastik durumunuzu seçin; konumunuzu ekleyip doğrudan WhatsApp üzerinden iletin.</p>
+
+      <label for="vehicleType">Araç Tipi</label>
+      <select id="vehicleType">
+        <option value="Binek Araç">Binek Araç</option>
+        <option value="SUV / 4x4">SUV / 4x4</option>
+        <option value="Hafif Ticari">Hafif Ticari</option>
+      </select>
+
+      <label for="issueType">Lastik Sorunu</label>
+      <select id="issueType">
+        <option value="Lastik Patladı / Yedek Lastik Takılacak">Lastik Patladı / Yedek Lastik Takılacak</option>
+        <option value="Yerinde Fitil / Lastik Tamiri Lazım">Yerinde Fitil / Lastik Tamiri Lazım</option>
+        <option value="Lastik Yarıldı / Yeni Lastik Gerekli">Lastik Yarıldı / Yeni Lastik Gerekli</option>
+        <option value="Bijon / Kriko / Sibop Sorunu">Bijon / Kriko / Sibop Sorunu</option>
+      </select>
+
+      <label for="districtSelect">Bulunduğunuz Bölge / Otoyol</label>
+      <select id="districtSelect" onchange="updateEta()">
+        <option value="Konak / Alsancak" data-eta="20-30 dk">Konak / Alsancak</option>
+        <option value="Bornova / Manisa Yolu" data-eta="20-35 dk">Bornova / Manisa Yolu</option>
+        <option value="Karşıyaka / Bostanlı" data-eta="25-35 dk">Karşıyaka / Bostanlı</option>
+        <option value="Buca / Tınaztepe" data-eta="20-35 dk">Buca / Tınaztepe</option>
+        <option value="Gaziemir / Adnan Menderes" data-eta="20-35 dk">Gaziemir / Adnan Menderes</option>
+        <option value="Bayraklı / Çiğli" data-eta="25-40 dk">Bayraklı / Çiğli</option>
+        <option value="Balçova / Narlıdere / Güzelbahçe" data-eta="25-40 dk">Balçova / Narlıdere / Güzelbahçe</option>
+        <option value="Çeşme Otoyolu / Urla" data-eta="30-45 dk">Çeşme Otoyolu / Urla</option>
+        <option value="Aydın Otoyolu / Menderes / Torbalı" data-eta="30-50 dk">Aydın Otoyolu / Menderes / Torbalı</option>
+        <option value="İzmir Çevre Yolu" data-eta="20-35 dk">İzmir Çevre Yolu</option>
+      </select>
+
+      <label for="noteInput">Adres veya Ek Not (İsteğe Bağlı)</label>
+      <input id="noteInput" type="text" placeholder="Örn: Çeşme otobanı sağ şerit, 4'lüler yanıyor" />
+
+      <div id="etaBox" class="status-box">
+        Seçili bölge için tahmini ulaşım süresi: <strong>20-30 dk</strong> • Acil Hat: <strong>0553 210 50 32</strong>
+      </div>
+
+      <div class="cta-row" style="margin-top:14px;">
+        <button class="btn btn-sec" type="button" onclick="getLocation()">Konumumu Bul</button>
+        <button class="btn btn-wa" type="button" onclick="sendWhatsApp(false)">WhatsApp ile Gönder</button>
+      </div>
+      <div id="locResult" style="margin-top:10px;font-size:0.88rem;color:#fbbf24;"></div>
+    </section>
+
+    <section class="card">
+      <h2>Mobil Lastik Yol Yardım Hizmetleri</h2>
+      <div class="grid-3">
+        <div class="mini-box">
+          <h3>Yerinde Lastik Tamiri</h3>
+          <p>Çivi, vida ve benzeri delinmelerde aracınızı çekiciye bindirmeden yerinde müdahale.</p>
+        </div>
+        <div class="mini-box">
+          <h3>Stepne &amp; Bijon Desteği</h3>
+          <p>Sıkışmış bijonlar, patlak lastik sökme-takma ve yedek lastik değişimi.</p>
+        </div>
+        <div class="mini-box">
+          <h3>7/24 Gece &amp; Otoyol Yardım</h3>
+          <p>Gece yarısı, hafta sonu ve resmi tatillerde İzmir cadde ve otoyollarında destek.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Yolda Kaldığınızda Güvenlik Adımları</h2>
+      <div class="grid-2">
+        <div class="mini-box">
+          <h3>1. Güvenli Noktaya Geçin</h3>
+          <p>Mümkünse aracınızı sağ emniyet şeridine veya yol dışındaki güvenli alana alın, dörtlü flaşörleri yakın.</p>
+        </div>
+        <div class="mini-box">
+          <h3>2. Konum Paylaşın ve Bekleyin</h3>
+          <p>Bariyer arkası gibi güvenli bir noktada bekleyin ve <strong>0553 210 50 32</strong> üzerinden konumunuzu iletin.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>İzmir Hizmet Bölgeleri &amp; Aramalar</h2>
+      <p>İzmir genelinde mobil lastikçi ve yol yardım aramalarında hızlı erişim için bölge ve hizmet etiketleri:</p>
+      <div class="chips">
+        <span class="chip">İzmir Mobil Lastikçi</span>
+        <span class="chip">İzmir Mobil Lastik Yol Yardım</span>
+        <span class="chip">En Yakın Lastikçi</span>
+        <span class="chip">7/24 Açık Lastikçi</span>
+        <span class="chip">Gece Açık Lastikçi</span>
+        <span class="chip">Nöbetçi Lastikçi</span>
+        <span class="chip">Yerinde Lastik Tamiri</span>
+        <span class="chip">Konak Lastikçi</span>
+        <span class="chip">Bornova Lastikçi</span>
+        <span class="chip">Karşıyaka Lastikçi</span>
+        <span class="chip">Buca Lastikçi</span>
+        <span class="chip">Gaziemir Lastikçi</span>
+        <span class="chip">Bayraklı &amp; Çiğli</span>
+        <span class="chip">Balçova &amp; Narlıdere</span>
+        <span class="chip">Çeşme Otoyolu</span>
+        <span class="chip">Aydın Otoyolu</span>
+        <span class="chip">İzmir Çevre Yolu</span>
+      </div>
+    </section>
+  </main>
+
+  <div class="sticky-bar">
+    <a class="btn btn-call" href="tel:05532105032">HEMEN ARA</a>
+    <button class="btn btn-wa" type="button" onclick="sendWhatsApp(true)">WHATSAPP KONUM</button>
+  </div>
+
+  <script>
+    const PHONE = "905532105032";
+    let currentCoords = "";
+
+    function updateEta() {
+      const sel = document.getElementById("districtSelect");
+      const eta = sel.options[sel.selectedIndex].getAttribute("data-eta") || "25-40 dk";
+      document.getElementById("etaBox").innerHTML =
+        `Seçili bölge için tahmini ulaşım süresi: <strong>${eta}</strong> • Acil Hat: <strong>0553 210 50 32</strong>`;
+    }
+
+    function getLocation() {
+      const out = document.getElementById("locResult");
+      if (!navigator.geolocation) {
+        out.textContent = "Tarayıcınız GPS konumunu desteklemiyor; bölge seçip WhatsApp'tan gönderebilirsiniz.";
+        return;
+      }
+      out.textContent = "Konum alınıyor...";
+      navigator.geolocation.getCurrentPosition(
+        (pos) => {
+          const lat = pos.coords.latitude.toFixed(6);
+          const lng = pos.coords.longitude.toFixed(6);
+          currentCoords = `https://maps.google.com/?q=${lat},${lng}`;
+          out.innerHTML = `Konum alındı: <a href="${currentCoords}" target="_blank" style="text-decoration:underline;">Haritada Gör</a>`;
+        },
+        () => {
+          out.textContent = "Konum izni verilmedi. Bölge bilginizle WhatsApp'tan mesaj gönderebilirsiniz.";
+        },
+        { enableHighAccuracy: true, timeout: 10000 }
+      );
+    }
+
+    function sendWhatsApp(quick) {
+      const vehicle = document.getElementById("vehicleType").value;
+      const issue = document.getElementById("issueType").value;
+      const district = document.getElementById("districtSelect").value;
+      const note = document.getElementById("noteInput").value.trim();
+
+      let msg = quick
+        ? `Merhaba İzmir Mobil Lastikçi, yolda kaldım. Acil lastik yol yardım talep ediyorum.`
+        : `Merhaba İzmir Mobil Lastikçi, yol yardım talep ediyorum.\nAraç: ${vehicle}\nSorun: ${issue}\nBölge: ${district}`;
+
+      if (note) msg += `\nNot: ${note}`;
+      if (currentCoords) msg += `\nKonum: ${currentCoords}`;
+
+      const url = `https://wa.me/${PHONE}?text=${encodeURIComponent(msg)}`;
+      window.open(url, "_blank", "noopener");
+    }
+  </script>
+</body>
+</html>
